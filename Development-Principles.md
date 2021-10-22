@@ -8,6 +8,6 @@
 
 ## GraphQL only
 
-## automate as much as reasonably possible, but no more
+## Automate as much as reasonably possible, but no more
 
 ## Bugs first, features second
