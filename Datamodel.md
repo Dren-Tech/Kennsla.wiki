@@ -1,0 +1,1 @@
+![Datamodel of Kennsla](https://raw.githubusercontent.com/Dren-Tech/Kennsla/main/docs/images/datamodel.png)
